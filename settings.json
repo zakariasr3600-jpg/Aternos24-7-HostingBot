@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "zakismp.aternos.me",
+    "ip": "zakismp-net.aternos.me:24195",
     "port": 24195,
     "version": "",
     "try-creative": false
